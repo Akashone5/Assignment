@@ -1,0 +1,14 @@
+package Assignment_recurssion;
+import java.util.*;
+public class a13 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        long a = sc.nextLong();
+        int b = sc.nextInt();
+        System.out.println(power(a, b));
+    }
+    public static long power(long a, int b) {
+        if (b == 0) return 1;
+        return a * power(a, b - 1);
+    }
+}
