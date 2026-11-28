@@ -1,4 +1,4 @@
-package Queue;
+package Assignment_Stack;
 import java.util.*;
 class P_Node{
     int data;

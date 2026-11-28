@@ -1,14 +1,14 @@
-package Queue;
+package Assignment_Stack;
 import java.util.*;
-class Node{
+class Palindrom{
     char data;
     Node next;
-    Node(char data){
+    Palindrom(char data){
         this.data=data;
         this.next=null;
     }
 }
-class Q_Stack{
+class PalStack{
     Node top;
     void push(char data){
         Node newNode=new Node(data);
@@ -24,7 +24,7 @@ class Q_Stack{
         return top==null;
     }
 }
-public class A{
+public class B{
     public static void main(String[] args){
         Scanner sc=new Scanner(System.in);
         Stack s=new Stack();
@@ -32,8 +32,16 @@ public class A{
         for(int i=0;i<str.length();i++){
             s.push(str.charAt(i));
         }
-        while(!s.isEmpty()){
-            System.out.print(s.pop());
+        boolean palindrome=true;
+        for(int i=0;i<str.length();i++){
+            if(str.charAt(i)!=s.pop()){
+                palindrome=false;
+                break;
+            }
         }
+        if(palindrome)
+            System.out.println("Palin");
+        else
+            System.out.println("Not Palin");
     }
 }
