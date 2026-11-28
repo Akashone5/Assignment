@@ -43,6 +43,5 @@ public class B{
             System.out.println("Palin");
         else
             System.out.println("Not Palin");
-        sc.close();
     }
 }

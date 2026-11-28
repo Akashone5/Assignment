@@ -46,6 +46,5 @@ public class C{
             s2.push(s1.pop());
         }
         s2.display();
-        sc.close();
     }
 }

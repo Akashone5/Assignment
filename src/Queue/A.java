@@ -35,6 +35,5 @@ public class A{
         while(!s.isEmpty()){
             System.out.print(s.pop());
         }
-        sc.close();
     }
 }

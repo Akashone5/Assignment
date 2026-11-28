@@ -49,6 +49,5 @@ public class D{
             System.out.println("Stack is empty");
         else
             System.out.println("Middle element: "+s.findMiddle());
-        sc.close();
     }
 }
