@@ -31,6 +31,7 @@ public class B{
         String str=sc.nextLine();
         for(int i=0;i<str.length();i++){
             s.push(str.charAt(i));
+
         }
         boolean palindrome=true;
         for(int i=0;i<str.length();i++){

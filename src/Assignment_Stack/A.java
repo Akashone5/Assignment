@@ -19,6 +19,7 @@ class Q_Stack{
         char data=top.data;
         top=top.next;
         return data;
+
     }
     boolean isEmpty(){
         return top==null;
